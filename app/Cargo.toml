@@ -1,0 +1,21 @@
+[package]
+name = "app-template"
+description = "Desktop app template: Rust, SQLite and GPUI"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+app-template-core = { path = "../crates/core" }
+async-channel = "2"
+chrono = "0.4"
+env_logger = { version = "0.11", default-features = false, features = ["auto-color"] }
+gpui = { package = "gpui-pre", version = "=0.3.14" }
+gpui-component = "0.11"
+# supplies the platform layer for this gpui
+gpui-kit = { version = "0.11", default-features = false }
+log = "0.4"
+
+[lints]
+workspace = true

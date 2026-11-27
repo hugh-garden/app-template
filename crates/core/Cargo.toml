@@ -1,0 +1,20 @@
+[package]
+name = "app-template-core"
+description = "Storage, settings and the background sampler"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+chrono = "0.4"
+csv = "1"
+log = "0.4"
+probe = { path = "../probe" }
+rusqlite = { version = "0.43", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"

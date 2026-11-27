@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=@NAME@
+Comment=@NAME@
+Exec=@EXEC@
+Icon=@SLUG@
+Terminal=false
+Categories=Utility;
+StartupWMClass=@SLUG@
+StartupNotify=true

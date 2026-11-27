@@ -1,0 +1,16 @@
+[package]
+name = "probe"
+description = "Reads system load; example domain crate with no Tauri dependency"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+thiserror = "2"
+
+[dev-dependencies]
+tempfile = "3"
